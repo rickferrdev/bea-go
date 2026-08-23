@@ -1,0 +1,4 @@
+.gocache/
+logs/
+coverage.out
+*.test
